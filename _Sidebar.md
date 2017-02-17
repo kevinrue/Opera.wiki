@@ -1,1 +1,3 @@
+# Shortcuts
+
 [[Specifications| Specifications]]
