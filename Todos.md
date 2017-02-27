@@ -18,3 +18,5 @@
 * Make sure a navigation bar is visible at all times (*i.e.*, on all pages) at the top of the screen, including links to the various important pages, and the signin/signout form.
 
 :white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
+
+:white_medium_small_square: Restrict users allowed to view/edit/delete records
