@@ -1,8 +1,8 @@
 :white_medium_small_square: Split React components into minimal unit components (*e.g.*, one form, one table).
 
-* :white_medium_small_square: extract the table of experiments from the `App` component, and make it its own component `ExperimentsTable`
-* :white_medium_small_square: extract the "add experiment" form from the `App` component and make it its own component `AddExperimentForm`
-* :white_medium_small_square: extract the "remove experiment" form from the `App` component and make it its own component `RemoveExperimentForm`
+* :white_check_mark: extract the table of experiments from the `App` component, and make it its own component `ExperimentsTable`
+* :white_check_mark: extract the "add experiment" form from the `App` component and make it its own component `AddExperimentForm`
+* :white_check_mark: extract the "remove experiment" form from the `App` component and make it its own component `RemoveExperimentForm`
 * :white_medium_small_square: rename the "summary of raw Fastq records" component to `RawFastqRecordsInfo`
 
 :white_medium_small_square: Set up routing to separate pages:
