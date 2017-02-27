@@ -1,9 +1,9 @@
-:white_medium_small_square: Split React components into minimal unit components (*e.g.*, one form, one table).
+:white_check_mark: Split React components into minimal unit components (*e.g.*, one form, one table).
 
 * :white_check_mark: extract the table of experiments from the `App` component, and make it its own component `ExperimentsTable`
 * :white_check_mark: extract the "add experiment" form from the `App` component and make it its own component `AddExperimentForm`
 * :white_check_mark: extract the "remove experiment" form from the `App` component and make it its own component `RemoveExperimentForm`
-* :white_medium_small_square: extract the "add raw Fastq records" form from the `RawFastqRecords` component and make it its own component.
+* :white_check_mark: extract the "add raw Fastq records" form from the `RawFastqRecords` component and make it its own component.
 * :white_check_mark: extract the "summary of raw Fastq records" component and make it its own component `RawFastqRecordsInfo`
 
 
