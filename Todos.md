@@ -10,5 +10,6 @@
 * :white_medium_small_square: `/experiments/add` : simple text box where a new experiment can be created by name
 * :white_medium_small_square: `/experiments/\<id\>` : profile page where metadata can be viewed/updated
 
-:white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
+* Make sure a navigation bar is visible at all times (*i.e.*, on all pages) at the top of the screen, including links to the various important pages, and the signin/signout form.
 
+:white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
