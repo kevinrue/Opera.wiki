@@ -1,3 +1,5 @@
 # Shortcuts
 
-[[Specifications| Specifications]]
+[[Home | Home]]
+
+[[Specifications | Specifications]]
