@@ -22,3 +22,6 @@
 :white_medium_small_square: Restrict users allowed to view/edit/delete records
 
 :white_medium_small_square: Restrict ability to create accounts to admin users.
+
+* :white_medium_small_square: : form to add accounts
+* :white_medium_small_square: : users roles/permissions (*e.g.*, admin, create/edit/delete, experiments/rawFastqRecords, ...)
