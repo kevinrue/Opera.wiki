@@ -4,7 +4,8 @@
 * :white_check_mark: extract the "add experiment" form from the `App` component and make it its own component `AddExperimentForm`
 * :white_check_mark: extract the "remove experiment" form from the `App` component and make it its own component `RemoveExperimentForm`
 * :white_medium_small_square: extract the "add raw Fastq records" form from the `RawFastqRecords` component and make it its own component.
-* :white_medium_small_square: rename the "summary of raw Fastq records" component to `RawFastqRecordsInfo`
+* :white_check_mark: extract the "summary of raw Fastq records" component and make it its own component `RawFastqRecordsInfo`
+
 
 :white_medium_small_square: Set up routing to separate pages:
 
