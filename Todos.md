@@ -20,3 +20,5 @@
 :white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
 
 :white_medium_small_square: Restrict users allowed to view/edit/delete records
+
+:white_medium_small_square: Restrict ability to create accounts to admin users.
