@@ -1,0 +1,14 @@
+:white_medium_small_square: Split React components into minimal unit components (*e.g.*, one form, one table).
+
+:white_medium_small_square: Set up routing to separate pages:
+
+* :white_medium_small_square: `/` : "Welcome <user/stranger>"
+* :white_medium_small_square: `/rawFastq/` : count of records, paired/single, partially/unannotated, ...
+* :white_medium_small_square: `/rawFastq/addBatch` : TAB-delimited text area form {filepath(s), metadata}
+* :white_medium_small_square: `/rawFastq/\<id\>` : profile page where metadata can be viewed/updated
+* :white_medium_small_square: `/experiments/` : name, number of samples, ...
+* :white_medium_small_square: `/experiments/add` : simple text box where a new experiment can be created by name
+* :white_medium_small_square: `/experiments/\<id\>` : profile page where metadata can be viewed/updated
+
+:white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
+
