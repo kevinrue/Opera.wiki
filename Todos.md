@@ -7,17 +7,19 @@
 * :white_check_mark: extract the "summary of raw Fastq records" component and make it its own component `RawFastqRecordsInfo`
 
 
-:white_medium_small_square: Set up routing to separate pages:
+:white_check_mark: Set up routing to separate pages:
 
-* :white_medium_small_square: `/` : "Welcome <user/stranger>"
-* :white_medium_small_square: `/rawFastq/` : count of records, paired/single, partially/unannotated, ...
-* :white_medium_small_square: `/rawFastq/addBatch` : TAB-delimited text area form {filepath(s), metadata}
-* :white_medium_small_square: `/rawFastq/\<id\>` : profile page where metadata can be viewed/updated
-* :white_medium_small_square: `/experiments/` : name, number of samples, ...
-* :white_medium_small_square: `/experiments/add` : simple text box where a new experiment can be created by name
-* :white_medium_small_square: `/experiments/\<id\>` : profile page where metadata can be viewed/updated
+* :white_check_mark: `/` : "Welcome <user/stranger>"
+* :white_check_mark: `/rawFastq/` : count of records, paired/single, partially/unannotated, ...
+* :white_check_mark: `/rawFastq/add` : TAB-delimited text area form {filepath(s), metadata}
+* :white_check_mark: `/rawFastq/:id` : profile page where metadata can be viewed/updated
+* :white_check_mark: `/experiments/` : name, number of samples, ...
+* :white_check_mark: `/experiments/add` : simple text box where a new experiment can be created by name
+* :white_check_mark: `/experiments/remove` : simple text box where a new experiment can be created by name
+* :x: `/experiments/:id` : profile page where metadata can be viewed/updated
+  - Experiments are a high-level entity that will be redesigned appropriately only after lower-level entities are consolidated. Other experiment pages listed above are currently kept for demonstration purpose only.
 
-* Make sure a navigation bar is visible at all times (*i.e.*, on all pages) at the top of the screen, including links to the various important pages, and the signin/signout form.
+:white_check_mark: Make sure a navigation bar is visible at all times (*i.e.*, on all pages) at the top of the screen, including links to the various important pages, and the signin/signout form.
 
 :white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
 
