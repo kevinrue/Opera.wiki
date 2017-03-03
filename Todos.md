@@ -21,7 +21,7 @@
 
 :white_check_mark: Make sure a navigation bar is visible at all times (*i.e.*, on all pages) at the top of the screen, including links to the various important pages, and the signin/signout form.
 
-:white_medium_small_square: Ensure subscription is ready before submitting query. Currently, 'undefined' is given as props because query is submitted before the subscription is ready. This result in misleading messages (record not found) and errors when trying to access fields before the object is actually returned.
+:white_check_mark: Ensure subscription is ready before submitting query. Currently, 'undefined' is given as props because query is submitted before the subscription is ready. This result in misleading messages (record not found) and errors when trying to access fields before the object is actually returned.
 
 :white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
 
