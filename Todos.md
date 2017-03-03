@@ -1,3 +1,5 @@
+:white_medium_small_square: Create a profile page/form for each raw FASTQ record
+
 :white_check_mark: Split React components into minimal unit components (*e.g.*, one form, one table).
 
 * :white_check_mark: extract the table of experiments from the `App` component, and make it its own component `ExperimentsTable`
