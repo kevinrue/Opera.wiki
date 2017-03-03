@@ -1,4 +1,6 @@
 :white_medium_small_square: Create a profile page/form for each raw FASTQ record
+* :white_check_mark: single-end
+* :white_medium_small_square: paired-end
 
 :white_check_mark: Split React components into minimal unit components (*e.g.*, one form, one table).
 
