@@ -1,8 +1,8 @@
-:white_medium_small_square: Validate database-related fields
-* :white_medium_small_square: Check that the sequencer is in the database
-* :white_medium_small_square: Check that file path are not in the database
+:white_check_mark: Validate database-related fields
+* :white_check_mark: Check that the sequencer is in the database
+* :white_check_mark: Check that file path are not in the database
 
-:white_medium_small_square: Re-use the components `RawFastqRecordPaired` and `RawFastqRecordSingle` both to display information of an existing record and to add a new one.
+:white_check_mark: Re-use the components `RawFastqRecordPaired` and `RawFastqRecordSingle` both to display information of an existing record and to add a new one.
 
 :white_check_mark: Split React components into minimal unit components (*e.g.*, one form, one table).
 
