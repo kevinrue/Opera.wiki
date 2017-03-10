@@ -6,7 +6,7 @@
 
 | Field | Value | Note |
 | :---: | :---- | ---- |
-| {filepath|first} | *String* |  File path of the first (or only) mate. |
+| {filepath\|first} | *String* |  File path of the first (or only) mate. |
 | second | *String* | File path of the second mate (paired-end records). |
 | ReadLength | *Number* |  |
 | SequencerId | *String* | Translated into sequencer name through a `Sequencers` collection. |
