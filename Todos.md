@@ -1,3 +1,10 @@
+:white_medium_small_square: Restrict users allowed to view/edit/delete records
+
+:white_medium_small_square: Restrict ability to create accounts to admin users.
+
+* :white_medium_small_square: : form to add accounts
+* :white_medium_small_square: : users roles/permissions (*e.g.*, admin, create/edit/delete, experiments/rawFastqRecords, ...)
+
 :white_check_mark: Validate database-related fields
 * :white_check_mark: Check that the sequencer is in the database
 * :white_check_mark: Check that file path are not in the database
@@ -34,10 +41,3 @@
 * :white_check_mark: paired-end
 
 :white_check_mark: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
-
-:white_medium_small_square: Restrict users allowed to view/edit/delete records
-
-:white_medium_small_square: Restrict ability to create accounts to admin users.
-
-* :white_medium_small_square: : form to add accounts
-* :white_medium_small_square: : users roles/permissions (*e.g.*, admin, create/edit/delete, experiments/rawFastqRecords, ...)
