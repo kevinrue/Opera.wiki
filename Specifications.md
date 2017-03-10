@@ -1,6 +1,6 @@
 # Database
 
-## Collection
+## Collections
 
 * Raw FASTQ records (*i.e.*, either one single-end or two paired-end FASTQ files)
 
