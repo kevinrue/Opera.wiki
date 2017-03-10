@@ -33,7 +33,7 @@
 * :white_check_mark: single-end
 * :white_check_mark: paired-end
 
-:white_medium_small_square: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
+:white_check_mark: Set up event database to store all updates (*e.g.*, \<user\> added/edited \<record(s)\>)
 
 :white_medium_small_square: Restrict users allowed to view/edit/delete records
 
