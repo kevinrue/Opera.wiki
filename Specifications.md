@@ -33,4 +33,4 @@ This is a relatively vague concept that was used as a toy concept to develop
 | Field | Value | Note |
 | :---: | :---- | ---- |
 | Name | *String* | |
-| Count | {c,u,d} | Count of samples (currently dummy value `0`) |
+| Count | *Number* | Count of samples (currently dummy value `0`) |
