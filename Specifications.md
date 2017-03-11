@@ -2,7 +2,9 @@
 
 ## Collections
 
-* Raw FASTQ records (*i.e.*, either one single-end or two paired-end FASTQ files)
+### Raw FASTQ records
+
+Either one single-end or two paired-end FASTQ files.
 
 | Field | Value | Note |
 | :---: | :---- | ---- |
@@ -12,7 +14,7 @@
 | SequencerId | *String* | Translated into sequencer name through a `Sequencers` collection. |
 | DateRun | *Date* | Date of sequencing run. |
 
-* Database events
+### Database events
 
 History of events relating to the creation, edition, and deletion of records from the database.
 
@@ -24,7 +26,7 @@ History of events relating to the creation, edition, and deletion of records fro
 | Collection | *String* | To store in a single database events relating to all entities (*e.g.*, `RawFastqRecords`) while ensuring that the combination `ObjectIds:Collection` is unique. |
 | Date | *Date* | |
 
-* Collection of experiments
+### Collection of experiments
 
 This is a relatively vague concept that was used as a toy concept to develop
 
