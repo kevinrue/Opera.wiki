@@ -7,5 +7,3 @@
 [[Database | Database]]
 
 [[Functionalities | Functionalities]]
-
-[[TODOs | Todos]]
