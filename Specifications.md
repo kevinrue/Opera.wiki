@@ -10,9 +10,9 @@ Either one single-end or two paired-end FASTQ files.
 | :---: | :---- | ---- |
 | {filepath\|first} | *String* |  File path of the first (or only) mate. |
 | second | *String* | File path of the second mate (paired-end records). |
-| ReadLength | *Number* |  |
-| SequencerId | *String* | Translated into sequencer name through a `Sequencers` collection. |
-| DateRun | *Date* | Date of sequencing run. |
+| readLength | *Number* |  |
+| sequencerId | *String* | Translated into sequencer name through a `Sequencers` collection. |
+| dateRun | *Date* | Date of sequencing run. |
 
 ### Database events
 
@@ -20,11 +20,11 @@ History of events relating to the creation, edition, and deletion of records fro
 
 | Field | Value | Note |
 | :---: | :---- | ---- |
-| UserId | *String* | |
-| Action | {c,u,d} | From the CRUD terminology. |
-| ObjectIds | *List* | A list accommodates batch operations |
-| Collection | *String* | To store in a single database events relating to all entities (*e.g.*, `RawFastqRecords`) while ensuring that the combination `ObjectIds:Collection` is unique. |
-| Date | *Date* | |
+| userId | *String* | |
+| action | {c,u,d} | From the CRUD terminology. |
+| objectIds | *List* | A list accommodates batch operations |
+| collection | *String* | To store in a single database events relating to all entities (*e.g.*, `RawFastqRecords`) while ensuring that the combination `ObjectIds:Collection` is unique. |
+| date | *Date* | |
 
 ### Collection of experiments
 
