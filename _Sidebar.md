@@ -2,6 +2,8 @@
 
 [[Home | Home]]
 
-[[Specifications | Specifications]]
+Specifications
+- [[Database | Database]]
+- [[Functionalities | Functionalities]]
 
 [[TODOs | Todos]]
